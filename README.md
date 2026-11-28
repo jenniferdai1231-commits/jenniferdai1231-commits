@@ -283,7 +283,7 @@ Designed and developed an interactive personal career portfolio through an AI-as
 
 Master of Management in Logistics and Supply Chain
 
-September 2025 - December 2026 (Expected)
+September 2025 - December 2026 
 
 ### University of Toronto
 
