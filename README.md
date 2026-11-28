@@ -2,19 +2,32 @@
 
 ### Operations Planning | Supply Chain Planning | Business Analytics
 
-[![Supply Chain](https://img.shields.io/badge/Supply_Chain-Planning-4682B4?style=flat-square)](#operations--supply-chain-planning)
-
-[![Python](https://img.shields.io/badge/Python-Analytics-3776AB?style=flat-square&logo=python&logoColor=white)](#data-analytics--quantitative-modelling)
-
-[![Excel](https://img.shields.io/badge/Excel-Optimization-217346?style=flat-square)](#technical-skills--tools)
-
-[![AI](https://img.shields.io/badge/AI-Assisted_Workflows-9575CD?style=flat-square)](#digital-transformation--ai-applications)
+[![Supply Chain](https://img.shields.io/badge/Supply_Chain-Planning-4682B4?style=flat-square)](#supply-chain-planning)
+[![Python](https://img.shields.io/badge/Python-Analytics-3776AB?style=flat-square&logo=python&logoColor=white)](#data-analytics)
+[![Excel](https://img.shields.io/badge/Excel-Optimization-217346?style=flat-square)](#technical-skills)
+[![AI](https://img.shields.io/badge/AI-Assisted_Workflows-9575CD?style=flat-square)](#digital-transformation)
 
 📍 Hangzhou, China
 
-🌐 [Personal Portfolio](https://jenniferdai1231-commits.github.io/portfolio/) | [LinkedIn](https://www.linkedin.com/in/shuyangdaijennifer) | [Email](mailto:jenniferdai1231@gmail.com)
+🌐 [Personal Portfolio](https://jenniferdai1231-commits.github.io/portfolio/) | 💼 [LinkedIn](https://www.linkedin.com/in/shuyangdaijennifer) | 📧 [Email](mailto:jenniferdai1231@gmail.com)
 
 ---
+
+### 🧭 Quick Navigation
+
+[About Me](#about-me) ·
+[Core Expertise](#core-expertise) ·
+[Technical Skills](#technical-skills) ·
+[Featured Projects](#featured-projects) ·
+[Achievements](#achievements) ·
+[Currently Learning](#learning) ·
+[Personal Strengths](#personal-strengths) ·
+[Education](#education) ·
+[Contact](#contact)
+
+---
+
+<a name="about-me"></a>
 
 ## 🌱 About Me
 
@@ -28,18 +41,11 @@ I enjoy learning new analytical tools, exploring emerging technologies and apply
 
 ---
 
-### Quick Navigation
-
-[About Me](#about-me) ·
-[Core Expertise](#core-expertise) ·
-[Technical Skills](#technical-skills--tools) ·
-[Projects](#featured-projects) ·
-[Achievements](#selected-track-record) ·
-[Learning](#currently-learning--exploring) ·
-[Education](#education) ·
-[Contact](#lets-connect)
+<a name="core-expertise"></a>
 
 ## 🎯 Core Expertise
+
+<a name="supply-chain-planning"></a>
 
 ### Operations & Supply Chain Planning
 
@@ -49,6 +55,8 @@ I enjoy learning new analytical tools, exploring emerging technologies and apply
 - Capacity and resource allocation modelling
 - Cost, service and resilience trade-off analysis
 - Operational performance and process improvement
+
+<a name="data-analytics"></a>
 
 ### Data Analytics & Quantitative Modelling
 
@@ -67,6 +75,8 @@ I enjoy learning new analytical tools, exploring emerging technologies and apply
 - Market research and competitive analysis
 - Commercial feasibility and cost-benefit analysis
 
+<a name="digital-transformation"></a>
+
 ### Digital Transformation & AI Applications
 
 - AI-assisted research and business analysis
@@ -77,10 +87,12 @@ I enjoy learning new analytical tools, exploring emerging technologies and apply
 
 ---
 
+<a name="technical-skills"></a>
+
 ## 🛠️ Technical Skills & Tools
 
 | Category | Tools & Methods |
-| --- | --- |
+| :--- | :--- |
 | Programming & Statistics | Python, R, Stata |
 | Data Analytics | Pandas, Matplotlib, Jupyter Notebook |
 | Optimization | Excel Solver, Scenario Analysis |
@@ -93,11 +105,20 @@ I enjoy learning new analytical tools, exploring emerging technologies and apply
 
 ---
 
+<a name="featured-projects"></a>
+
 ## 📌 Featured Projects
 
-### Deloitte SC&NO Graduate Case Competition
+### 01. Deloitte SC&NO Graduate Case Competition
 
 Developed a team recommendation for a premium athletic apparel brand's expansion into South America.
+
+<details>
+<summary><b>Explore Project Details</b></summary>
+
+<br>
+
+**Project Focus**
 
 - Market prioritization across target countries
 - Five-year cost and breakeven analysis
@@ -106,31 +127,65 @@ Developed a team recommendation for a premium athletic apparel brand's expansion
 
 **Methods:** Network Design, Cost Modelling, Strategic Planning
 
-### Credit Card Default Prediction
+</details>
+
+### 02. Credit Card Default Prediction
 
 Developed and evaluated six classification models to identify high-risk credit card customers.
+
+<details>
+<summary><b>Explore Project Details</b></summary>
+
+<br>
+
+**Analytical Approach**
 
 - Conducted exploratory data analysis using Python
 - Applied K-fold cross-validation for model evaluation
 - Selected Linear Discriminant Analysis as the best-performing model
-- Achieved 82.06% prediction accuracy and 0.94 recall for defaults
+
+**Key Results**
+
+| Performance Metric | Result |
+| :--- | :--- |
+| Prediction Accuracy | 82.06% |
+| Default Recall | 0.94 |
 
 **Tools:** Python, Pandas, Matplotlib, Machine Learning
 
-### Entrepreneurial Finance & Business Plan
+</details>
+
+### 03. Entrepreneurial Finance & Business Plan
 
 Evaluated the commercial viability and funding potential of a navigation application.
+
+<details>
+<summary><b>Explore Project Details</b></summary>
+
+<br>
+
+**Analytical Approach**
 
 - Developed a DCF valuation model
 - Conducted SWOT and competitive positioning analysis
 - Delivered an investor-oriented business pitch
-- Achieved a top 10% course grade
+
+**Key Achievement:** Top 10% course grade
 
 **Methods:** Financial Modelling, DCF, Market Analysis
 
-### Workplace Collaboration Network Analysis
+</details>
+
+### 04. Workplace Collaboration Network Analysis
 
 Exploring employee interaction patterns and workplace collaboration through temporal network analysis.
+
+<details>
+<summary><b>Explore Research Details</b></summary>
+
+<br>
+
+**Research Focus**
 
 - Data processing and validation
 - Employee interaction analysis
@@ -139,9 +194,18 @@ Exploring employee interaction patterns and workplace collaboration through temp
 
 **Status:** Ongoing research project
 
-### Professional Portfolio Website
+</details>
+
+### 05. Professional Portfolio Website
 
 Designed and developed an interactive personal career portfolio through an AI-assisted development workflow.
+
+<details>
+<summary><b>Explore Project Details</b></summary>
+
+<br>
+
+**Key Features**
 
 - Responsive Modern Bento interface
 - Multi-page navigation
@@ -150,21 +214,29 @@ Designed and developed an interactive personal career portfolio through an AI-as
 
 **Tools:** HTML, CSS, JavaScript, GitHub
 
-🔗 [Explore my portfolio](https://jenniferdai1231-commits.github.io/portfolio/)
+</details>
+
+🌐 [View Live Portfolio](https://jenniferdai1231-commits.github.io/portfolio/) | [View Repository](https://github.com/jenniferdai1231-commits/portfolio)
+
+> **Data Privacy:** Public project materials will use authorized, anonymized or synthetic datasets where appropriate. Confidential company information, client records and restricted academic research data will not be disclosed.
 
 ---
+
+<a name="achievements"></a>
 
 ## 📊 Selected Track Record
 
 | Achievement | Result |
-| --- | --- |
-| Credit Card Default Prediction | 82.06% Accuracy |
-| Default Classification | 0.94 Recall |
-| Entrepreneurial Finance Project | Top 10% Course Grade |
-| CITIC Securities | 2 Client Return Projection Reports |
-| Knowlecy Technologies | Contributed to a Successful Competitive Bid |
+| :--- | :--- |
+| Credit Card Default Prediction | **82.06% Accuracy** |
+| Default Classification | **0.94 Recall** |
+| Entrepreneurial Finance Project | **Top 10% Course Grade** |
+| CITIC Securities | **2 Client Return Projection Reports** |
+| Knowlecy Technologies | **Contributed to a Successful Competitive Bid** |
 
 ---
+
+<a name="learning"></a>
 
 ## 📚 Currently Learning & Exploring
 
@@ -186,32 +258,42 @@ Designed and developed an interactive personal career portfolio through an AI-as
 
 ---
 
+<a name="personal-strengths"></a>
+
 ## ✨ Personal Strengths
 
-- **Analytical Thinking:** Breaking complex problems into structured and measurable components.
-- **Commercial Awareness:** Connecting operational decisions with financial and business outcomes.
-- **Cross-functional Collaboration:** Working effectively across teams and business functions.
-- **Learning Agility:** Adapting quickly to new tools, methods and business environments.
-- **Problem Solving:** Developing practical solutions through structured analysis.
-- **Bilingual Communication:** English and Mandarin Chinese.
+| Strength | What I Bring |
+| :--- | :--- |
+| Analytical Thinking | Breaking complex problems into structured and measurable components. |
+| Commercial Awareness | Connecting operational decisions with financial and business outcomes. |
+| Cross-functional Collaboration | Working effectively across teams and business functions. |
+| Learning Agility | Adapting quickly to new tools, methods and business environments. |
+| Problem Solving | Developing practical solutions through structured analysis. |
+| Bilingual Communication | English and Mandarin Chinese. |
 
 ---
 
+<a name="education"></a>
+
 ## 🎓 Education
 
-**University of Windsor | Odette School of Business**
+### University of Windsor
+
+**Odette School of Business**
 
 Master of Management in Logistics and Supply Chain
 
 September 2025 - December 2026 (Expected)
 
-**University of Toronto**
+### University of Toronto
 
 Bachelor of Commerce in Finance and Economics
 
 September 2021 - April 2025
 
 ---
+
+<a name="contact"></a>
 
 ## 📬 Let's Connect
 
@@ -222,12 +304,16 @@ I am open to early-career opportunities in:
 - Demand & Supply Planning
 - Business and Operations Analytics
 
-🌐 [Personal Portfolio](https://jenniferdai1231-commits.github.io/portfolio/)
-
-💼 [LinkedIn](https://www.linkedin.com/in/shuyangdaijennifer)
-
-📧 [Email Me](mailto:jenniferdai1231@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Personal-Portfolio-4682B4?style=for-the-badge)](https://jenniferdai1231-commits.github.io/portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shuyangdaijennifer)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jenniferdai1231@gmail.com)
 
 ---
 
-*Commercially minded. Analytically driven. Operationally focused.*
+<p align="center">
+  <i>Commercially minded. Analytically driven. Operationally focused.</i>
+</p>
+
+<p align="center">
+  <a href="#about-me">Back to About Me ↑</a>
+</p>
