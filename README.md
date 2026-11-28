@@ -2,10 +2,13 @@
 
 ### Operations Planning | Supply Chain Planning | Business Analytics
 
-![Supply Chain](https://img.shields.io/badge/Supply_Chain-Planning-4682B4?style=flat-square)
-![Python](https://img.shields.io/badge/Python-Analytics-3776AB?style=flat-square&logo=python&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-Optimization-217346?style=flat-square)
-![AI](https://img.shields.io/badge/AI-Assisted_Workflows-9575CD?style=flat-square)
+[![Supply Chain](https://img.shields.io/badge/Supply_Chain-Planning-4682B4?style=flat-square)](#operations--supply-chain-planning)
+
+[![Python](https://img.shields.io/badge/Python-Analytics-3776AB?style=flat-square&logo=python&logoColor=white)](#data-analytics--quantitative-modelling)
+
+[![Excel](https://img.shields.io/badge/Excel-Optimization-217346?style=flat-square)](#technical-skills--tools)
+
+[![AI](https://img.shields.io/badge/AI-Assisted_Workflows-9575CD?style=flat-square)](#digital-transformation--ai-applications)
 
 📍 Hangzhou, China
 
@@ -24,6 +27,17 @@ I am passionate about transforming complex business problems into structured, da
 I enjoy learning new analytical tools, exploring emerging technologies and applying them to real-world business challenges.
 
 ---
+
+### Quick Navigation
+
+[About Me](#about-me) ·
+[Core Expertise](#core-expertise) ·
+[Technical Skills](#technical-skills--tools) ·
+[Projects](#featured-projects) ·
+[Achievements](#selected-track-record) ·
+[Learning](#currently-learning--exploring) ·
+[Education](#education) ·
+[Contact](#lets-connect)
 
 ## 🎯 Core Expertise
 
